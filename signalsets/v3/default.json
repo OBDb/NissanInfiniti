@@ -2,7 +2,7 @@
   "commands": [
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1101"}, "freq": 1,
   "signals": [
-    {"id": "NI_ECT", "path": "Engine.Generic", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine coolant temperature", "description": "Your engine temperature must operate within a certain temperature range to operate efficiently and safely. If it runs too hot, then your engine could be permanently damaged. If it runs too cold, then your engine will use more fuel than necessary."}
+    {"id": "NI_ECT", "path": "Engine.Generic", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Engine coolant temperature", "suggestedMetric": "engineCoolantTemperature", "description": "Your engine temperature must operate within a certain temperature range to operate efficiently and safely. If it runs too hot, then your engine could be permanently damaged. If it runs too cold, then your engine will use more fuel than necessary."}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1102"}, "freq": 0.25,
   "signals": [
@@ -22,7 +22,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1106"}, "freq": 0.25,
   "signals": [
-    {"id": "NI_IAT", "path": "Engine.Generic", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Intake air temperature"}
+    {"id": "NI_IAT", "path": "Engine.Generic", "fmt": { "len": 8, "max": 205, "min": -50, "add": -50, "unit": "celsius" }, "name": "Intake air temperature", "suggestedMetric": "intakeAirTemperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1107"}, "freq": 0.25,
   "signals": [
@@ -130,7 +130,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1201"}, "freq": 1,
   "signals": [
-    {"id": "NI_RPM", "path": "Engine.Generic", "fmt": { "len": 16, "max": 6000, "mul": 12.5, "unit": "rpm" }, "name": "Engine RPM"}
+    {"id": "NI_RPM", "path": "Engine.Generic", "fmt": { "len": 16, "max": 6000, "mul": 12.5, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "din": "C0", "dout": "81", "cmd": {"22": "1203"}, "freq": 5,
   "signals": [
